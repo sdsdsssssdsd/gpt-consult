@@ -1,5 +1,5 @@
 gpt-consult - DSH skill package (working snapshot)
-generated:  2026-12-11
+generated:  2026-12-11  (diagrams/ added)
 source:     local DSH skill copy, sanitized (Windows username replaced with <you>)
 install to: <home>/.dsh/skills/gpt-consult/   (SKILL.md must sit directly there)
 excluded:   state/, bench/, __pycache__/, *.bak-*, *.rollback-*, *.log, *.pyc
@@ -9,6 +9,16 @@ sha256                                                              bytes  file
 c3fd471a80e19fc14f0f61fed761abfeecee43f5c59b4a0a7ecdfdcd5cd4a8b2     4066  gpt-consult/contract/ACCEPTANCE.md
 9f8526ad4335591960493b08effa1f64679fd35461f7d0b9658128b95bbcac4f     1383  gpt-consult/contract/gate-report.schema.json
 4513ae225c8e2ae196c0e53b32c64b415abe1879499fb1daca754e86b9a7c1ff     1517  gpt-consult/contract/task.schema.json
+005e08a305ed6f19bd7b9541c854e9dba5e8f43d80f0e84c9f4e2d676e89deda    21332  gpt-consult/diagrams/01_full_branch.drawio
+797b25283a17721e8071560cc633fd603d695dd0fc6cb4fc7f57784861c2e39d  1257816  gpt-consult/diagrams/01_full_branch.png
+849965bd67e2cfa4c0f56b853457bcce2e1fc9f385d4275bf2679c6aa5035202    13617  gpt-consult/diagrams/02_state_machine.drawio
+cd4407671054a679fb4d6e28affb2756894ff9ec0ea7594a091ab311436d3794   504328  gpt-consult/diagrams/02_state_machine.png
+5f29bdb190959be048cf93b61b6b116f38228bfcca0550f892256c707f33d235     1362  gpt-consult/diagrams/03_simple.mermaid.md
+9b849d7a941af36daabbc31bfd24befec7a331cf2b1a36f83bafc65b24300f81     1081  gpt-consult/diagrams/03_simple.mmd
+dea4b4229a0ee898b59c966c93759a8061357921ee35c073fad7efa6dbc4213f   106652  gpt-consult/diagrams/03_simple.preview.png
+18be0d4407e95898f8831a0038cd82b5c793c75b942d3526b492cecc6f839601    28568  gpt-consult/diagrams/build_diagrams.py
+6aa72ed2ae0670e338d4cf9774e2e80e4459656d216ba563003440b82fbaa195     6583  gpt-consult/diagrams/README.md
+82d0e78d848dc4e449730d004e4dc242cd2cd0140dca526afac03b555486fbe6    12008  gpt-consult/diagrams/validate_geometry.py
 f67daf0bce13d60d148192024b7aba681822104a73cb2af5ba68ec7e25d64eb3     4239  gpt-consult/INSTALL.md
 7a475cc9adad413ffe29cabc6b840e87a253e18304f35f04eeb330e1427d8999     1069  gpt-consult/LICENSE
 e19883d61212bc3b6c2a0c8a159f9b1cd54bdcf8baa123208abb90d544494df0      753  gpt-consult/qqnt/config.example.json
@@ -114,4 +124,4 @@ ca678aafb89dcd02369726dff89e2fe4f7f4487d6d0ee757c769a46f2c369de2      654  gpt-c
 3e62441b326d9a8817639369a7b2a430e42fe6914796766d2b7289d247f799e2     1554  gpt-consult/tests/EXECUTION_EVIDENCE.md
 92ae1da306b07d7212babaaae15616e69d2da8d2cb8708ad685a0538078a18cf    21190  gpt-consult/tests/test_skill_acceptance.py
 
-files: 108   total bytes: 656429
+files: 118   total bytes: 2609776

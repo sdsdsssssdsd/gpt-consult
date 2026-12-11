@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net" agent="build_diagrams.py" version="24.7.17" type="device">
+  <diagram id="02_state_machine" name="状态机与五道门">
+    <mxGraphModel dx="1220" dy="1260" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1220" pageHeight="1260" math="1" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="T" value="&lt;b&gt;gpt-consult 状态机与五道门｜ARCHIVED 不等于 ACCEPTED&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="30" width="1100" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="S0" value="&lt;b&gt;LOCAL_ONLY&lt;/b&gt;&lt;br&gt;尚未写 G0 四行卡；继续本地读" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#7f7f7f;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="110" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="S1" value="&lt;b&gt;LOCAL_BLOCKED&lt;/b&gt;&lt;br&gt;四行卡齐全，仓库确实答不了" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#7f7f7f;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="220" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="S2" value="&lt;b&gt;PACKAGE_READY&lt;/b&gt;&lt;br&gt;完整 zip + prompt 快照 + 包 sha256" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#7f7f7f;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="330" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="S3" value="&lt;b&gt;SEND_READY&lt;/b&gt;&lt;br&gt;chip / 字节数 / 发送键三查通过" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#7f7f7f;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="440" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="S4" value="&lt;b&gt;STREAMING&lt;/b&gt;&lt;br&gt;已发送；stop 可见或文本在增长" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#7f7f7f;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="550" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="S5" value="&lt;b&gt;RESPONSE_STABLE&lt;/b&gt;&lt;br&gt;stop 消失 + 长度两次不变" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#7f7f7f;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="660" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="S6" value="&lt;b&gt;EXTRACT_VERIFIED&lt;/b&gt;&lt;br&gt;三闸通过 + 回执 bodyInRaw=true" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#7f7f7f;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="770" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="S7" value="&lt;b&gt;ARCHIVED&lt;/b&gt;&lt;br&gt;五轴路径 + 五行头 + index 哈希" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#7f7f7f;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="880" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="S8" value="&lt;b&gt;LOCAL_VERIFIED&lt;/b&gt;&lt;br&gt;统一检查器 exit 0 + 本地复算完成" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#7f7f7f;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="990" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="S9" value="&lt;b&gt;ACCEPTED&lt;/b&gt;&lt;br&gt;用户确认 / 交付（终态）" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#5a8a1e;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1100" width="300" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="SI" value="&lt;b&gt;INTERRUPTED&lt;/b&gt;&lt;br&gt;错误条 / 流中止：先落档，再决定续写" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;dashed=0;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=11;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="600" width="280" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="LG" value="&lt;b&gt;图例&lt;/b&gt;&lt;br&gt;实线 = 正常流转；红色虚线 = 失败回退 / 中断&lt;br&gt;本图只画状态与门；轮次无固定上限（补料环见 01 图）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b3b3b3;dashed=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1120" width="400" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="e0_S0_S1" value="G0 四行卡齐全" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.0;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S0" target="S1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1_S1_S2" value="G0 通过" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.0;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S1" target="S2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2_S2_S3" value="zip + sha256 + prompt 快照" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.0;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S2" target="S3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3_S3_S4" value="G1 三查通过" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.0;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S3" target="S4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4_S4_S5" value="G2｜stop 消失 + 60s×2 等长" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.0;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S4" target="S5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5_S5_S6" value="三闸 + 回执 bodyInRaw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.0;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S5" target="S6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6_S6_S7" value="G3｜五轴 + index + batch" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.0;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S6" target="S7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7_S7_S8" value="结构校验 exit 0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.0;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S7" target="S8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8_S8_S9" value="G4｜本地复算 + 未命中项" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.0;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S8" target="S9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9_S4_SI" value="错误条 / 流中止" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.6;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S4" target="SI">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="720" y="588"/><mxPoint x="720" y="638"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e10_SI_S6" value="部分稿先落档" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.6;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="SI" target="S6">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="700" y="620"/><mxPoint x="700" y="808"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e11_SI_S3" value="重发（仍是整包）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.6;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="SI" target="S3">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="900" y="478"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e12_S3_S2" value="三查失败" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S3" target="S2">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="210" y="478"/><mxPoint x="210" y="368"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e13_S5_S4" value="假稳定" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S5" target="S4">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="180" y="698"/><mxPoint x="180" y="588"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e14_S6_S5" value="三闸失败" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S6" target="S5">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="150" y="808"/><mxPoint x="150" y="698"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e15_S7_S6" value="结构错误" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S7" target="S6">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="120" y="918"/><mxPoint x="120" y="808"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e16_S8_S1" value="结论不成立" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S8" target="S1">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="90" y="1028"/><mxPoint x="90" y="258"/></Array></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

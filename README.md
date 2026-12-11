@@ -111,6 +111,9 @@ G0 证明卡住  →  G1 组包发问  →  G2 取文取图  →  G3 归档  →
 
 每一道门都有对应的 `scripts/check_*.py`，跑出 0 才允许进下一道。**没有「我感觉做完了」这个状态。**
 
+> 图在 `diagrams/`：`03_simple.mermaid.md` 一眼看懂九步；`01_full_branch.drawio` 画全三出口与五条回退；`02_state_machine.drawio` 对上 11 个状态。
+> **注意一个容易画错的地方**：GPT 是**逐部分**写的，所以 G2 取文 / G3 归档 / G4 复算在**环内**，每轮都跑一遍，然后才判断「还缺什么」。把取文放到环外就变成「假设它一次写完」，与实际不符。
+
 - **Phase 0**：写 G0 四行卡（问题 / 已排除 / 已测量 / 为什么仓库答不了）。写不出 → 回本地读。
 - **Phase 1**：冻结证据包（`QUESTION.md` + `DELTA.md` + `raw/` + `src/` + `contract/`），按节切分单文件 ≤2,400 字符（某些站会在约 2,500 字符处截断单文件）。
 - **Phase 2**：发送三查 → 轮询 → 落盘。
@@ -141,6 +144,7 @@ gpt-consult/
 ├─ scripts/                     36 个检查器 / 提取器（Python + Node + PowerShell）
 ├─ templates/                   批次、问题、回执、验收的 JSON/MD 骨架
 ├─ contract/                    机器可读 schema（task / gate-report）+ ACCEPTANCE.md
+├─ diagrams/                    三张流程图（draw.io 源 + Mermaid + 生成/校验脚本，见目录内 README）
 ├─ tests/                       验收用例与执行证据
 └─ qqnt/                        附属子系统：QQ NT 群消息只读管线（独立 README）
 ```
