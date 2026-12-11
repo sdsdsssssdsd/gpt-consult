@@ -1,0 +1,46 @@
+# ---- 运行时状态（机器本地，不进公开仓）----
+state/
+state.json
+*.state.json
+
+# ---- 备份与历史副本 ----
+*.bak
+*.bak-*
+*.rollback-*
+*.orig
+*.rej
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+
+# ---- 咨询产物（属于各项目的数据，不属于技能）----
+consult/
+outputs/
+*.zip
+
+# ---- 本机/编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.log
+
+# ---- 凭据类（永远不要提交）----
+.env
+.env.*
+accounts.local.json
+cookies*.json
+*profile*/

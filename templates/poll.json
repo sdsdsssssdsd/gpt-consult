@@ -1,0 +1,18 @@
+{
+  "roundId": "__ROUND_ID__",
+  "attemptId": "__ATTEMPT_ID__",
+  "samples": [
+    {
+      "at": "__T0__",
+      "chars": 0,
+      "stop": true,
+      "error": null
+    },
+    {
+      "at": "__T1__",
+      "chars": 0,
+      "stop": false,
+      "error": null
+    }
+  ]
+}

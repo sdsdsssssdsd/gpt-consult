@@ -1,0 +1,12 @@
+{
+  "conversationId": "__CONVERSATION_ID__",
+  "source": "backend-api:current_node.parent.reverse",
+  "retrievedAt": "__RETRIEVED_AT__",
+  "dedupe": "none",
+  "rawChars": 0,
+  "rawSha256": "__RAW_SHA256__",
+  "bodyChars": 0,
+  "bodySha256": "__BODY_SHA256__",
+  "bodyInRaw": false,
+  "checks": {}
+}

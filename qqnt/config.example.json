@@ -1,0 +1,30 @@
+{
+  "live": {
+    "uin": "2790805903",
+    "dir": "D:/qq文件/Tencent Files/<QQ号>/nt_qq/nt_db",
+    "db": "nt_msg.db",
+    "group_info": "group_info.db"
+  },
+  "work": "_local/impl_work",
+  "ledger": "_local/impl_work/ledger.db",
+  "group_id": 0,
+  "watchdog_seconds": 600,
+  "toolkit": "tools/ntqq-db-toolkit",
+  "alert": {
+    "webhook": "",
+    "dir": "_local/impl_work/alerts",
+    "max_stale_hours": 6,
+    "max_pending_wal": 8388608,
+    "max_run_seconds": 900,
+    "smtp": {
+      "enabled": true,
+      "host": "smtp.qq.com",
+      "port": 465,
+      "tls": true,
+      "user": "<发件邮箱@qq.com>",
+      "to": "<收件邮箱@qq.com>",
+      "credentials_path": "C:/Users/<用户名>/.qqsync/smtp.json"
+    },
+    "notify_new": true
+  }
+}

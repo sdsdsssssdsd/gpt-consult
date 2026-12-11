@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GptConsultTask",
+  "type": "object",
+  "required": [
+    "taskId",
+    "taskType",
+    "consultMode",
+    "ruleVersion",
+    "skillHash",
+    "plannedParts"
+  ],
+  "properties": {
+    "taskId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "taskType": {
+      "type": "string",
+      "enum": [
+        "local",
+        "gpt",
+        "gemini",
+        "dual",
+        "polish",
+        "workbuddy",
+        "image",
+        "migration"
+      ]
+    },
+    "deliveryTarget": {
+      "type": "string"
+    },
+    "consultMode": {
+      "type": "string",
+      "enum": [
+        "local",
+        "single",
+        "dual"
+      ]
+    },
+    "ruleVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "skillHash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "batchId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "plannedParts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "localEvidenceRefs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "roundRefs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "archivePlanRef": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gateReportRefs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

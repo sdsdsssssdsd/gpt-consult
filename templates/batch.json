@@ -1,0 +1,16 @@
+{
+  "batchId": "__BATCH_ID__",
+  "topicKey": "__TOPIC_KEY__",
+  "startedAt": "__STARTED_AT__",
+  "groups": {
+    "__GROUP__": {
+      "models": {
+        "__MODEL__": {
+          "label": "__MODEL_LABEL__"
+        }
+      },
+      "parts": {},
+      "packages": {}
+    }
+  }
+}

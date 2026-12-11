@@ -1,0 +1,14 @@
+{
+  "taskId": "__TASK_ID__",
+  "taskType": "__TASK_TYPE__",
+  "deliveryTarget": "__DELIVERY_TARGET__",
+  "consultMode": "__CONSULT_MODE__",
+  "ruleVersion": "__RULE_VERSION__",
+  "skillHash": "__SKILL_HASH__",
+  "batchId": "__BATCH_ID__",
+  "plannedParts": [],
+  "localEvidenceRefs": [],
+  "roundRefs": [],
+  "archivePlanRef": null,
+  "gateReportRefs": []
+}

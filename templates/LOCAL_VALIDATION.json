@@ -1,0 +1,16 @@
+{
+  "batchId": "__BATCH_ID__",
+  "status": "ACCEPTED",
+  "localEvidenceRefs": [
+    "__EVIDENCE_REF__"
+  ],
+  "checks": [
+    {
+      "claim": "__CLAIM__",
+      "command": "__COMMAND__",
+      "exitCode": 0,
+      "output": "__OUTPUT__",
+      "outputSha256": "__OUTPUT_SHA256__"
+    }
+  ]
+}

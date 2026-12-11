@@ -1,0 +1,37 @@
+{
+  "roundId": "__ROUND_ID__",
+  "attemptId": "__ATTEMPT_ID__",
+  "phase": "__PHASE__",
+  "channel": "gpt",
+  "package": {
+    "path": "__ZIP_PATH__",
+    "bytes": 0,
+    "sha256": "__ZIP_SHA256__",
+    "requiredFiles": [
+      "QUESTION.md",
+      "DELTA.md",
+      "raw/",
+      "src/",
+      "contract/"
+    ]
+  },
+  "chip": {
+    "present": true,
+    "name": "__ZIP_NAME__",
+    "bytes": 0
+  },
+  "sendButton": {
+    "ariaDisabled": false
+  },
+  "pill": {
+    "text": "__PILL__"
+  },
+  "prompt": {
+    "path": "__PROMPT_PATH__",
+    "sha256": "__PROMPT_SHA256__"
+  },
+  "sent": {
+    "at": "__SENT_AT__",
+    "evidenceRef": "__SENT_EVIDENCE__"
+  }
+}
