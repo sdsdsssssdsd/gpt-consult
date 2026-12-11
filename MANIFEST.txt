@@ -17,7 +17,7 @@ cd4407671054a679fb4d6e28affb2756894ff9ec0ea7594a091ab311436d3794   504328  gpt-c
 9b849d7a941af36daabbc31bfd24befec7a331cf2b1a36f83bafc65b24300f81     1081  gpt-consult/diagrams/03_simple.mmd
 dea4b4229a0ee898b59c966c93759a8061357921ee35c073fad7efa6dbc4213f   106652  gpt-consult/diagrams/03_simple.preview.png
 18be0d4407e95898f8831a0038cd82b5c793c75b942d3526b492cecc6f839601    28568  gpt-consult/diagrams/build_diagrams.py
-6aa72ed2ae0670e338d4cf9774e2e80e4459656d216ba563003440b82fbaa195     6583  gpt-consult/diagrams/README.md
+30a72f211a90a26035c6741eb26b3f74a53867d79a5dfc6fb8c2c55a96591e59     6846  gpt-consult/diagrams/README.md
 82d0e78d848dc4e449730d004e4dc242cd2cd0140dca526afac03b555486fbe6    12008  gpt-consult/diagrams/validate_geometry.py
 f67daf0bce13d60d148192024b7aba681822104a73cb2af5ba68ec7e25d64eb3     4239  gpt-consult/INSTALL.md
 7a475cc9adad413ffe29cabc6b840e87a253e18304f35f04eeb330e1427d8999     1069  gpt-consult/LICENSE
@@ -124,4 +124,4 @@ ca678aafb89dcd02369726dff89e2fe4f7f4487d6d0ee757c769a46f2c369de2      654  gpt-c
 3e62441b326d9a8817639369a7b2a430e42fe6914796766d2b7289d247f799e2     1554  gpt-consult/tests/EXECUTION_EVIDENCE.md
 92ae1da306b07d7212babaaae15616e69d2da8d2cb8708ad685a0538078a18cf    21190  gpt-consult/tests/test_skill_acceptance.py
 
-files: 118   total bytes: 2609776
+files: 118   total bytes: 2610039
